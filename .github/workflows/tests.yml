@@ -1,0 +1,31 @@
+name: Project Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Check project structure
+        run: |
+          test -f README.md
+          test -f .gitignore
+          test -d docs
+          test -d src
+          test -d tests
+
+      - name: Compile
+        run: python -m compileall -q src
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -t . -v
