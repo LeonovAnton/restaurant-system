@@ -1,6 +1,7 @@
 """Демонстрація роботи ядра системи."""
 from decimal import Decimal
 
+from restaurant.bill import split_equally
 from restaurant.menu import Dish, Menu
 from restaurant.order import Order
 
@@ -24,3 +25,5 @@ if __name__ == "__main__":
     for item in order.items:
         print(f"  {item.dish.name} x {item.quantity} = {item.total} грн")
     print(f"Разом: {order.total} грн")
+    parts = ", ".join(str(part) for part in split_equally(order, 3))
+    print(f"На трьох гостей: {parts} грн")
