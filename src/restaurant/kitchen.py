@@ -1,7 +1,7 @@
 """Черга кухні."""
 
 # Скільки хвилин страва може готуватися без позначки «Затримка» (ФВ-3.4)
-DELAY_LIMIT_MIN = 20
+DELAY_LIMIT_MIN = 25
 
 
 def is_delayed(minutes: int) -> bool:
