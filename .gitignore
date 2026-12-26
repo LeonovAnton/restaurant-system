@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Локальні дані та журнали
+*.db
+*.log
+
+# Секрети та налаштування середовища
+.env
+
+# IDE та ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
