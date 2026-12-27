@@ -12,7 +12,7 @@ class LoyaltyTest(unittest.TestCase):
     def test_bonus_reduces_total(self):
         self.assertEqual(
             apply_bonus(Decimal("790"), Decimal("200"), Decimal("120")),
-            Decimal("680"),
+            Decimal("670"),
         )
 
     def test_whole_balance_can_be_used(self):
