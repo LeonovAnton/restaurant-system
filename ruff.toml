@@ -1,0 +1,8 @@
+# Перевірка стилю коду (GitHub Actions, завдання «Code style»)
+target-version = "py311"
+line-length = 100
+src = ["src"]
+
+[lint]
+# E, W – стиль PEP 8, F – помилки (Pyflakes), I – порядок імпортів
+select = ["E", "W", "F", "I"]
